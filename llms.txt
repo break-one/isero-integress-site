@@ -3,21 +3,11 @@
 > 医療法人インテグレス理事長・伊勢呂 哲也が発信する、ED・AGA・再生医療・腸内細菌の解説サイト。中学生にも分かる言葉で、結論から先に書いています。
 
 ## 記事
-- [腸内細菌ってなに？ 体にどう関係するの？](https://isero-integress.com/articles/gut-basics/): 腸の中には、とてもたくさんの細菌がすんでいます。体によいはたらきをする菌、わるいはたらきをする菌、どちらでもない菌がいて
+- [再生医療とは？ 自分の力を使う治療](https://isero-integress.com/articles/regenerative-basics/): 再生医療は、自分の血液や細胞がもつ「治る力」を使って、傷んだところの回復を助ける治療です。多くは保険がきかない「自由診療」です。費用と、リスク・副作用をよく聞いたうえで、決めましょう。
+- [AGA（男性型脱毛症）とは](https://isero-integress.com/articles/aga-overview/): AGA（男性型脱毛症）は、男性ホルモンの影響で髪の成長期が短くなり、生え際や頭頂部（頭のてっぺん）から少しずつ薄くなっていく、進行性の脱毛症です。
+- [ED（勃起不全）とは](https://isero-integress.com/articles/ed-overview/): ED（勃起不全）は、「満足な性行為を行うのに十分な勃起が得られない、または続けられない状態」のことです。まったく勃起しない場合だけを指すのではありません。日本では成人男性の約3割にみられる、ありふれた体の変化です。
+- [腸内細菌ってなに？ 体にどう関係するの？](https://isero-integress.com/articles/gut-basics/): 腸の中には、とてもたくさんの細菌がすんでいます。体によいはたらきをする菌、わるいはたらきをする菌、どちらでもない菌がいて、そのバランスが大切です。バランスがよいと、おなかの調子や体のはたらきによい影響があると考えられています。
 
 ## サイトについて
 - [運営情報](https://isero-integress.com/about/)
 - [プライバシーポリシー](https://isero-integress.com/privacy/)
-
-## クリニック
-- [大宮エヴァグリーンクリニック](https://omiyaever.jp/)
-- [池袋消化器内科・泌尿器科クリニック](https://hinyouki-shokaki.jp/)
-- [新橋消化器内科・泌尿器科クリニック](https://shokaki-hinyouki.jp/)
-- [東京泌尿器科クリニック上野](https://hinyouki.jp/)
-
-## 発信
-- [YouTube](https://www.youtube.com/@iserotetsuya)
-- [Instagram](https://www.instagram.com/isero_doctor)
-- [X](https://x.com/iserotetsuya)
-- [TikTok](https://www.tiktok.com/@doctor_isero)
-- [note](https://note.com/iserotetsuya/all)

@@ -1,0 +1,20 @@
+# 毎日 0:10（日本時間）に、公開日を過ぎた記事を検索対象（index）に切り替え、sitemap.xml を更新します。
+name: seo-daily
+on:
+  schedule:
+    - cron: '10 15 * * *'   # UTC 15:10 = JST 0:10
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/seo_update.py .
+      - name: Commit if changed
+        run: |
+          git config user.name "seo-bot"
+          git config user.email "seo-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "seo: update index/sitemap" && git push)
